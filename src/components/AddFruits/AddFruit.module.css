@@ -1,0 +1,53 @@
+.todoTop {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.todoTop input {
+  flex: 1;
+  min-width: 200px;
+  max-width: 360px;
+  background: var(--chalkboard-light);
+  border: 2px dashed var(--chalk-dim);
+  border-radius: 8px;
+  padding: 12px 16px;
+  color: var(--chalk);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.todoTop input::placeholder {
+  color: var(--chalk-dim);
+}
+
+.todoTop input:focus {
+  border-style: solid;
+  border-color: var(--lemon);
+  background: #23331f;
+}
+
+.todoTop button {
+  background: var(--lemon);
+  color: var(--chalkboard);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.todoTop button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(242, 194, 48, 0.35);
+}
+
+.todoTop button:active { transform: translateY(0); }
+.todoTop button:focus-visible { outline: 3px solid var(--chalk); outline-offset: 2px; }
